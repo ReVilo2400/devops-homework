@@ -1,0 +1,1 @@
+Czym jest DevOps? To w skrócie łączenie świata programowania (Dev) i operacji IT (Ops), żeby wszystko działało szybciej i sprawniej. Chcę tu nauczyć się przede wszystkim stawiać aplikacje w kontenerach (Docker) i ogarnąć automatyczne wdrażanie kodu (CI/CD).
